@@ -1,0 +1,7 @@
+Extracted Email Addresses
+==============================
+support@codealpha.tech
+services@codealpha.tech
+billing@company.com
+admin@mysite.org
+intern.raza@uos.edu.pk
